@@ -14,16 +14,13 @@ pre-commit:
         parallel: true
         jobs:
           # SECTION - QA
-          - name: typescript
+          - name: type check
             glob: '*.{ts,tsx}'
-            run: na tsc
-          - name: vitest
+            run: bun check
+          - name: unit test
             glob: '*.ts'
             run: na vitest related --run {staged_files}
-          - name: storybook
-            glob: '*.tsx'
-            run: echo 'use storybook'
-          - name: playwright
+          - name: e2e test
             glob: '*.{ts,tsx}'
             run: nr e2e
           # SECTION - Audit
@@ -32,7 +29,7 @@ pre-commit:
           - name: audit
             run: na audit || true
           #SECTION - Misc
-          - name: knip
+          - name: redundancy check
             run: na knip --no-exit-code --no-config-hints
 
 prepare-commit-msg:
