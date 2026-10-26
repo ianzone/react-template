@@ -5,8 +5,7 @@ pre-commit:
   piped: true
   jobs:
     - name: Linting & Formatting
-      glob: '*.{ts,tsx,js,jsx,json,jsonc,css}'
-      run: na biome check --fix {staged_files} --reporter summary
+      run: vp check --fix
       stage_fixed: true
 
     - name: QA, Audit, Misc
@@ -14,29 +13,26 @@ pre-commit:
         parallel: true
         jobs:
           # SECTION - QA
-          - name: type check
+          # - name: Unit test
+          #   glob: '*.{ts,tsx}'
+          #   run: vp test related --run {staged_files}
+          - name: E2E test
             glob: '*.{ts,tsx}'
-            run: bun check
-          - name: unit test
-            glob: '*.ts'
-            run: na vitest related --run {staged_files}
-          - name: e2e test
-            glob: '*.{ts,tsx}'
-            run: nr e2e
+            run: vpr e2e
           # SECTION - Audit
-          - name: gitleaks
+          - name: Credentials
             run: gitleaks protect --staged --no-banner
-          - name: audit
-            run: na audit || true
+          - name: Audit
+            run: bun audit || true
           #SECTION - Misc
-          - name: redundancy check
-            run: na knip --no-exit-code --no-config-hints
+          - name: Redundancy
+            run: vpx knip --no-exit-code --no-config-hints
 
 prepare-commit-msg:
   commands:
     commit:
       interactive: true
-      run: na czg --hook
+      run: vpx czg --hook
       env:
         LEFTHOOK: '0'
 

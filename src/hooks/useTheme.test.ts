@@ -1,5 +1,6 @@
-import { describe, expect, test } from 'vitest';
+import { describe, expect, test } from 'vite-plus/test';
 import { renderHook } from 'vitest-browser-react';
+
 import { useTheme } from './useTheme';
 
 describe('useTheme', () => {

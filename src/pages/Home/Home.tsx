@@ -1,17 +1,18 @@
 import { reactLogo } from 'src/assets';
 import { Counter } from 'src/components';
 import { MyContainer } from 'src/containers';
+
 import styles from './styles.module.css';
 
 export function Home() {
   return (
     <div>
       <div>
-        <a href='https://vitejs.dev' target='_blank' rel='noreferrer'>
-          <img src='/vite.svg' className={styles.logo} alt='Vite logo' />
+        <a href="https://vitejs.dev" target="_blank" rel="noreferrer">
+          <img src="/favicon.svg" className={styles.logo} alt="Vite logo" />
         </a>
-        <a href='https://reactjs.org' target='_blank' rel='noreferrer'>
-          <img src={reactLogo} className={`${styles.react} ${styles.logo}`} alt='React logo' />
+        <a href="https://reactjs.org" target="_blank" rel="noreferrer">
+          <img src={reactLogo} className={`${styles.react} ${styles.logo}`} alt="React logo" />
         </a>
       </div>
       <h1>Vite + React</h1>

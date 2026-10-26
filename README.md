@@ -12,7 +12,7 @@
     <td>Building</td>
     <td>
       <a href="https://www.typescriptlang.org/"><img src='https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&labelColor=grey'></a>
-      <a href="https://cn.vitejs.dev/"><img src='https://img.shields.io/badge/Vite-646CFF?logo=Vite&labelColor=grey'></a>
+      <a href="https://cn.vitejs.dev/"><img src='https://img.shields.io/badge/Vite+-646CFF?logo=Vite&labelColor=grey'></a>
     </td>
     <td>
       <a href="https://vite-pwa-org.netlify.app/"><img src='https://img.shields.io/badge/PWA-35849a?logo=pwa&labelColor=grey'>
@@ -22,7 +22,7 @@
   <tr>
     <td>Linting</td>
     <td>
-      <a href="https://biomejs.dev/zh-cn/guides/getting-started/"><img src='https://img.shields.io/badge/Biome-blue?logo=biome&labelColor=grey'></a>
+      <a href="https://www.oxcjs.com/zh/guide/usage/linter/config.html"><img src='https://img.shields.io/badge/Oxc-00F7F1?logo=oxc&labelColor=grey'></a>
     </td>
     <td>
       <a href="https://github.com/huacnlee/autocorrect"><img src='https://img.shields.io/badge/A-AutoCorrect-blue?labelColor=grey'></a>
@@ -66,6 +66,7 @@
 </table>
 
 # MCP / CLI / [SKILLS](https://skills.sh/)
+
 <table>
   <td>
     <a href="https://playwright.dev/docs/getting-started-cli"><img src='https://img.shields.io/badge/🎭-Playwright-2EAD33?labelColor=grey'></a>
