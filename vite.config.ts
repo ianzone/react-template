@@ -7,9 +7,10 @@ import { playwright } from 'vite-plus/test/browser-playwright';
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [
-    codeInspectorPlugin({
-      bundler: 'vite',
-    }),
+    process.env.VITEST !== 'true' &&
+      codeInspectorPlugin({
+        bundler: 'vite',
+      }),
     react({ compiler: true }),
     process.env.NODE_ENV === 'development' &&
       nitro({
